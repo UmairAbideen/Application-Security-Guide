@@ -1,4 +1,4 @@
-# ⚡ Laravel 10 Application Security Guide
+# ⚡ Application Security Guide
 
 This project demonstrates important **Application Security techniques in Laravel 10** to protect applications from common security vulnerabilities and follow secure coding practices.
 
